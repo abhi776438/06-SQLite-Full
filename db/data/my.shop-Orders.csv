@@ -1,0 +1,4 @@
+ID,product_ID,quantity,totalPrice,orderedAt,status
+1,1,2,2599.98,2024-02-01T10:00:00Z,Delivered
+2,2,5,149.95,2024-02-02T11:00:00Z,Delivered
+3,3,1,89.99,2024-02-03T12:00:00Z,Shipped

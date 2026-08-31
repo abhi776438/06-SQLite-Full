@@ -1,0 +1,6 @@
+ID,name,category,price,stock,description,createdAt
+1,Laptop Pro 15,Electronics,1299.99,25,High-performance laptop with 16GB RAM,2024-01-01T00:00:00Z
+2,Wireless Mouse,Accessories,29.99,150,Ergonomic wireless mouse 2.4GHz,2024-01-02T00:00:00Z
+3,Mechanical Keyboard,Accessories,89.99,80,Tactile mechanical keyboard RGB,2024-01-03T00:00:00Z
+4,4K Monitor,Electronics,549.99,30,27-inch 4K IPS display,2024-01-04T00:00:00Z
+5,USB-C Hub,Accessories,49.99,200,7-in-1 USB-C hub,2024-01-05T00:00:00Z

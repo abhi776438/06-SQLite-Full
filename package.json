@@ -1,0 +1,15 @@
+{
+  "name": "06-sqlite",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "cds run",
+    "watch": "cds watch"
+  },
+  "dependencies": {
+    "@sap/cds": "^7",
+    "express": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^1"
+  }
+}
